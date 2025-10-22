@@ -1,0 +1,11 @@
+-r test.txt
+-r docs.txt
+twine
+pytest-benchmark
+wheel
+mypy
+flake8
+black
+pdbpp
+ipython
+mypy
